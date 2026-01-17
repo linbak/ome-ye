@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>OME YE</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>OME YE</header>
+
+<div class="container">
+  
+  <div class="video-area">
+    <video id="localVideo" autoplay muted playsinline></video>
+    <video id="remoteVideo" autoplay playsinline></video>
+  </div>
+
+  <div class="side">
+    <div class="status" id="status">Idle</div>
+
+    <div class="controls">
+      <button id="startBtn">START</button>
+      <button id="nextBtn">NEXT</button>
+    </div>
+
+    <div class="chat" id="chatBox" style="display:none;">
+      <div id="messages"></div>
+
+      <div class="input-area">
+        <input id="msgInput" placeholder="Ketik pesan..." />
+        <button id="sendBtn">Send</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
